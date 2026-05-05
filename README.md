@@ -5,10 +5,7 @@ Same Node.js + Express API, deployed two ways on AWS:
 - **ECS Fargate** behind an Application Load Balancer (serverless containers).
 - **Amazon EKS** with a managed node group and a Kubernetes `LoadBalancer` Service.
 
-The goal is not to ship a product — it is to demonstrate the end-to-end
-delivery path on both AWS container platforms with side-by-side proof:
-build the image, push it to ECR, deploy it, route real traffic through it,
-and verify it from outside AWS.
+The goal is not to ship a product. It is to demonstrate the end-to-end delivery path on both AWS container platforms with side-by-side proof. Build the image, push it to ECR, deploy it, route real traffic through it and verify it from outside AWS.
 
 ## Tech Stack
 
